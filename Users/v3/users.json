@@ -4,7 +4,6 @@
       "Poppo_"
     ],
     "standard": [
-      "HAYASABRO",
       "Hii27",
       "hiro124",
       "afro-da-afro"
@@ -61,14 +60,13 @@
     ],
     "standard": [
       "afro-da-afro",
-      "HAYASABRO",
       "Hii",
-      "SimpleTimer",
       "しろりんご",
       "ヒロ/フルトラひろさんのラボノート"
     ],
     "lite": [
       "736NAZ",
+      "Ame Anzu",
       "amino",
       "banado",
       "beko",
@@ -80,7 +78,6 @@
       "GODしょうた",
       "hatopopopo",
       "jie3",
-      "jten 0415",
       "K1e /けぇさん",
       "Keephell",
       "KTORI",
@@ -97,7 +94,6 @@
       "qwert",
       "RuMcha",
       "shula",
-      "Swel",
       "taki",
       "Tetekuku",
       "TNDS",
@@ -119,14 +115,12 @@
       "ちゃる",
       "ドンツク",
       "にわさね",
-      "ぬ",
       "はやねねる",
       "ハラキリザムライ",
       "はる",
       "ぴよ汰。",
       "ぴりぷん",
       "ぷっちょ",
-      "へっぽこ",
       "ほしもり",
       "まい",
       "みずあめ",
@@ -176,6 +170,7 @@
     "halutuba": "perm_megaphone,perm_grab_rod,perm_image_pad,tag_staff",
     "AdHoc_owner": "perm_image_pad",
     "sleeping_now": "perm_megaphone,perm_image_pad,perm_stage_control,tag_staff",
-    "想海さゆき_イベント用": "perm_megaphone,perm_grab_rod,perm_image_pad,perm_world_status,perm_teleport_admin,tag_staff"
+    "想海さゆき_イベント用": "perm_megaphone,perm_grab_rod,perm_image_pad,perm_world_status,perm_teleport_admin,tag_staff",
+    "VRCくりえいてぃ部": "perm_megaphone,perm_grab_rod,perm_image_pad,perm_world_status,perm_teleport_admin,perm_cardboard,perm_reset_pen,perm_stage_control,perm_ops_log,perm_level_restore,perm_sliden,tag_group_owner,tag_staff"
   }
 }
