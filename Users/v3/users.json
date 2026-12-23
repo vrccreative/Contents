@@ -48,7 +48,8 @@
       "想海さゆき",
       "水瀬ハク",
       "犬乃ぴすけ",
-      "hikka06"
+      "hikka06",
+      "まがちゃん"
     ],
     "standard": [],
     "lite": []
@@ -169,9 +170,9 @@
     "想海さゆき": "perm_megaphone,perm_grab_rod,perm_image_pad,perm_world_status,perm_teleport_admin,tag_staff",
     "NOXvenda85": "tag_prop_modeler",
     "halutuba": "perm_megaphone,perm_grab_rod,perm_image_pad,tag_staff",
-    "AdHoc_owner": "perm_image_pad",
     "sleeping_now": "perm_megaphone,perm_image_pad,perm_stage_control,tag_staff",
     "想海さゆき_イベント用": "perm_megaphone,perm_grab_rod,perm_image_pad,perm_world_status,perm_teleport_admin,tag_staff",
-    "VRCくりえいてぃ部": "perm_megaphone,perm_grab_rod,perm_image_pad,perm_world_status,perm_teleport_admin,perm_cardboard,perm_reset_pen,perm_stage_control,perm_ops_log,perm_level_restore,perm_sliden,tag_group_owner,tag_staff"
+    "VRCくりえいてぃ部": "perm_megaphone,perm_grab_rod,perm_image_pad,perm_world_status,perm_teleport_admin,perm_cardboard,perm_reset_pen,perm_stage_control,perm_ops_log,perm_level_restore,perm_sliden,tag_group_owner,tag_staff",
+    "まがちゃん": "perm_megaphone,perm_grab_rod,perm_image_pad,perm_world_status,perm_teleport_admin,perm_cardboard,perm_reset_pen,perm_stage_control,perm_ops_log,tag_staff"
   }
 }
